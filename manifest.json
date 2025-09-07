@@ -1,0 +1,21 @@
+{
+    "name": "Todo",
+    "short_name": "Finance",
+    "start_url": "/todo/index.html",
+    "display": "standalone",
+    "background_color": "#5c7eb1",
+    "theme_color": "#5c7eb1",
+    "icons": [
+      {
+        "src": "/assets/logo.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/assets/logo.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
+  
